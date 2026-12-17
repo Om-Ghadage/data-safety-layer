@@ -1,0 +1,10 @@
+{
+  "test-key-123": {
+    "tenantId": "companyA",
+    "name": "Company A"
+  },
+  "test-key-456": {
+    "tenantId": "companyB",
+    "name": "Company B"
+  }
+}

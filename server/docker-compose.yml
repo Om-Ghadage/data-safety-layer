@@ -1,0 +1,14 @@
+version: "3.8"
+
+services:
+  udsl-server:
+    build: .
+    container_name: udsl-server
+    ports:
+      - "3001:3001"
+    volumes:
+      - ./wal.log:/app/wal.log
+      - ./snapshot.json:/app/snapshot.json
+      - ./checkpoint.json:/app/checkpoint.json
+      - ./apiKeys.json:/app/apiKeys.json
+    restart: always

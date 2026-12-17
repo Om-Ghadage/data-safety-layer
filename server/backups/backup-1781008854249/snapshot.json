@@ -1,0 +1,15 @@
+{
+  "doc1": {
+    "text": "Good Morning"
+  },
+  "doc2": {
+    "text": "Good Morning"
+  },
+  "doc3": {
+    "text": "Good Morning"
+  },
+  "companyA:doc1": {
+    "company": "A",
+    "name": "Om"
+  }
+}

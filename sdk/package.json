@@ -1,0 +1,31 @@
+{
+  "name": "udsl-sdk",
+  "version": "1.0.7",
+  "description": "Crash-safe data recovery SDK (WAL + Snapshot based)",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "cli"
+  ],
+  "bin": {
+    "udsl": "./cli/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "recovery",
+    "wal",
+    "snapshot",
+    "crash-recovery",
+    "offline-first",
+    "sdk"
+  ],
+  "author": "Om Ghadage",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^6.0.3"
+  }
+}

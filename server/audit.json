@@ -1,0 +1,45 @@
+[
+  {
+    "id": "d0c46a95-c019-4ca5-84df-d92fce45bc29",
+    "tenantId": "companyA",
+    "user": "system",
+    "action": "WRITE",
+    "details": {
+      "key": "companyA:doc1",
+      "eventId": "53223634-7321-41b0-b8ca-4d280f7cc519"
+    },
+    "timestamp": 1781008802807
+  },
+  {
+    "id": "ed508895-b96b-4661-8d1c-befa98deac98",
+    "tenantId": "system",
+    "user": "admin",
+    "action": "BACKUP_CREATED",
+    "details": {
+      "location": "C:\\Users\\OM Ghadage\\OneDrive\\Desktop\\data-safety-layer\\server\\backups\\backup-1781008854249"
+    },
+    "timestamp": 1781008854261
+  },
+  {
+    "id": "172f02fc-2fbc-4424-84c9-40b88dfe652c",
+    "tenantId": "companyA",
+    "user": "system",
+    "action": "WRITE",
+    "details": {
+      "key": "companyA:doc1",
+      "eventId": "7510563a-850b-45ef-ac15-fd8e4d3fd68c"
+    },
+    "timestamp": 1781329645886
+  },
+  {
+    "id": "e0abef86-a98b-40b2-9fbd-4268ffc719f3",
+    "tenantId": "companyA",
+    "user": "system",
+    "action": "WRITE",
+    "details": {
+      "key": "companyA:doc1",
+      "eventId": "6acb1c2f-46e5-4181-ad99-e6e81bad5653"
+    },
+    "timestamp": 1781329956204
+  }
+]

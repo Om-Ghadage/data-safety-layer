@@ -1,0 +1,1 @@
+removed trimwal from snapshotStore.ts so wal.log can write entries

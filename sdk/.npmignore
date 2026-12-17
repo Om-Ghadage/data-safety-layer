@@ -1,0 +1,5 @@
+src
+test.ts
+*.log
+node_modules
+tsconfig.json

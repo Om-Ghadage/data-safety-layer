@@ -1,0 +1,9 @@
+[
+  {
+    "id": "1",
+    "email": "admin@test.com",
+    "password": "$2b$10$PUkNzKQRnkLirR/Ucs.xfOO8DEdE83JhnEEc6HN9F89e8lZuaOZlW",
+    "tenantId": "companyA",
+    "role": "admin"
+  }
+]
